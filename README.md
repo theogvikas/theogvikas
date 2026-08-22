@@ -30,3 +30,12 @@ Build resumes and LinkedIn posts with templates.
 ![Node.js](https://img.shields.io/badge/-Node.js-black?style=flat-square&logo=node.js)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=flat-square&logo=mongodb)
 ![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
+
+
+
+---
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=theogvikas&show_icons=true&theme=radical)
+![GitHub Streak](https://streak-stats.demolab.com?user=theogvikas&theme=radical)
