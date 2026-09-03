@@ -1,20 +1,16 @@
-### Hi, I'm Vikas Kumar 👋
+[Live Demo](https://reddit-frontend-five.vercel.app)
 
-Aspiring Web Application Developer skilled in JavaScript, React, and Redux — experienced in building responsive, user-friendly interfaces and collaborating on full-stack projects. Growing toward full-stack development.
+**API Cache Proxy**
+Frontend for a multi-tenant API caching proxy platform – tenant dashboards for cache rules, warming, API-key management, alerts, and billing. Built with Next.js, TypeScript, and Tailwind CSS, with real-time updates via Socket.IO and JWT-based auth.
+
+**[Resume Builder](https://github.com/theogvikas/resume-builder-v2-2)**
+Build resumes and LinkedIn posts with templates.
 
 ---
 
-### 🚀 Featured Projects
+### 🌐 Portfolio
 
-**[Reddit Clone](https://github.com/theogvikas/Reddit-Frontend)**  
-A Reddit-inspired web app with post creation, upvote/downvote functionality, and subreddit-style content feeds. Built with React (frontend) and Node/Express + MongoDB (backend).  
-🔗 [Live Demo](https://reddit-frontend-five.vercel.app)
-
-**API Cache Proxy**  
-Frontend for a multi-tenant API caching proxy platform — tenant dashboards for cache rules, warming, API-key management, alerts, and billing. Built with Next.js, TypeScript, and Tailwind CSS, with real-time updates via Socket.IO and JWT-based auth.
-
-**[Resume Builder](https://github.com/theogvikas/resume-builder-v2-2)**  
-Build resumes and LinkedIn posts with templates.
+[theogvikas.github.io/portfolio](https://theogvikas.github.io/portfolio/)
 
 ---
 
