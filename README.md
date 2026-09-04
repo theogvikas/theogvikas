@@ -1,28 +1,24 @@
-[Live Demo](https://reddit-frontend-five.vercel.app)
+### 🚀 Featured Projects
 
-**API Cache Proxy**
-Frontend for a multi-tenant API caching proxy platform – tenant dashboards for cache rules, warming, API-key management, alerts, and billing. Built with Next.js, TypeScript, and Tailwind CSS, with real-time updates via Socket.IO and JWT-based auth.
+* **[Edge API Gateway](https://github.com/theogvikas/edge-api-gateway)** ([Live Demo](https://edge-api-gateway-pi.vercel.app)) — Enterprise Multi-Tenant Routing & Security Control Hub. Built with Next.js App Router on Vercel and Node.js/Express on Render, featuring header-based API key validation, workspace isolation, and real-time node health telemetry.
+* **[API Cache Proxy](https://github.com/theogvikas/api-cache-proxy)** — Multi-tenant API caching proxy platform with tenant dashboards, cache rules, warming, and API-key management. Built with Next.js, TypeScript, Tailwind CSS, Socket.IO, and JWT auth.
 
-**[Resume Builder](https://github.com/theogvikas/resume-builder-v2-2)**
-Build resumes and LinkedIn posts with templates.
+---
+
+### 💻 Full-Stack Applications
+
+* **[Reddit-Frontend](https://github.com/theogvikas/Reddit-Frontend)** ([Live Demo / Repo](https://github.com/theogvikas/Reddit-Frontend)) — Reddit clone frontend featuring post creation, voting, and session auth built with React, Redux, and Tailwind CSS.
+* **[Reddit-Backend](https://github.com/theogvikas/Reddit-Backend)** ([API Repo](https://github.com/theogvikas/Reddit-Backend)) — Reddit clone backend featuring user sessions, Cloudinary image integration, and RESTful routing built with Node.js, Express, and MongoDB.
+* **[Resume Builder](https://github.com/theogvikas/resume-builder)** — Tool for building resumes and LinkedIn posts with custom templates.
 
 ---
 
 ### 🌐 Portfolio
 
-[theogvikas.github.io/portfolio](https://theogvikas.github.io/portfolio/)
+[theogvikas.github.io/portfolio](https://theogvikas.github.io/portfolio)
 
 ---
 
-### 🧰 Tech Stack
+### 🛠️ Tech Stack
 
-![HTML5](https://img.shields.io/badge/-HTML5-black?style=flat-square&logo=html5)
-![CSS3](https://img.shields.io/badge/-CSS3-black?style=flat-square&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
-![TypeScript](https://img.shields.io/badge/-TypeScript-black?style=flat-square&logo=typescript)
-![React](https://img.shields.io/badge/-React-black?style=flat-square&logo=react)
-![Redux](https://img.shields.io/badge/-Redux-black?style=flat-square&logo=redux)
-![Next.js](https://img.shields.io/badge/-Next.js-black?style=flat-square&logo=next.js)
-![Node.js](https://img.shields.io/badge/-Node.js-black?style=flat-square&logo=node.js)
-![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=flat-square&logo=mongodb)
-![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
+`HTML5` `CSS3` `JavaScript` `TypeScript` `React` `Redux` `Next.js` `Node.js` `MongoDB` `Git`
